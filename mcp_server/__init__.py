@@ -1,0 +1,1 @@
+# Empty init file to make mcp_server a proper Python package

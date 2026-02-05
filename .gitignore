@@ -1,0 +1,124 @@
+# Dependencies
+  node_modules/
+
+  # Build outputs
+  .next/
+  out/
+  dist/
+  build/
+  .nuxt/
+  public/dist/
+  .npm/
+
+  # Environment variables
+  .env
+  .env.local
+  .env.development.local
+  .env.test.local
+  .env.production.local
+  .env.*
+
+  # Logs
+  logs/
+  *.log
+  npm-debug.log*
+  yarn-debug.log*
+  yarn-error.log*
+
+  # Runtime data
+  pids/
+  *.pid
+  *.seed
+  *.pid.lock
+
+  # Coverage directory used by tools like istanbul
+  coverage/
+  .nyc_output/
+
+  # TypeScript
+  *.tsbuildinfo
+  .next/tsconfig.tsbuildinfo
+
+  # Next.js
+  .next/
+  out/
+
+  # Next.js build output
+  .next/
+  .next/cache/
+
+  # Production build
+  dist/
+
+  # Local development variables
+  .env.local
+  .env.production.local
+  .env.development.local
+
+  # Database files
+  *.db
+  *.db-journal
+
+  # OS generated files
+  .DS_Store
+  .DS_Store?
+  ._*
+  .Spotlight-V100
+  .Trashes
+  ehthumbs.db
+  Thumbs.db
+
+  # Editor files
+  .vscode/
+  .idea/
+  *.swp
+  *.swo
+  *~
+
+  # Testing
+  coverage/
+  .nyc_output/
+
+  # Temporary files
+  tmp/
+  temp/
+
+  # Compiled Python files
+  __pycache__/
+  *.py[cod]
+  *$py.class
+
+  # Serverless folders
+  .serverless/
+
+  # Firebase
+  .firebase/
+
+  # Vuepress build output
+  .vuepress/dist
+
+  # vitepress build output
+  .vitepress/dist
+
+  # Server files
+  .svelte-kit/
+
+  Explanation of key sections:
+
+  Dependencies:
+  - node_modules/ - Ignores all installed Node.js packages
+
+  Build outputs:
+  - .next/ - Next.js build directory
+  - out/ - Static export directory for Next.js
+  - dist/, build/ - General build output directories
+
+  Environment files:
+  - .env* - All environment files that may contain sensitive data like API keys
+
+  Logs and temporary files:
+  - Various log files and temporary files that shouldn't be committed
+
+  OS and editor files:
+  - System files like .DS_Store (macOS)
+  - Editor configuration folders like .vscode/, .idea/
